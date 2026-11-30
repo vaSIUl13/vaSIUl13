@@ -19,8 +19,8 @@
 Full-Stack Developer with 1–2 years of commercial experience, building web products from idea to production. I focus on clean architecture, maintainable code and a product-oriented approach, where technical decisions serve real business value.
 
 - ⚛️ **Frontend** - scalable, type-safe interfaces with React, Next.js and TypeScript
-- ⚙️ **Backend** - reliable REST services with Node.js, Hono, Express and NestJS
-- 🗄️ **Data** - relational and document databases with PostgreSQL, Prisma, MongoDB and Firebase
+- ⚙️ **Backend** - reliable REST services with Node.js, Express, NestJS and Hono 
+- 🗄️ **Data** - relational and document databases with PostgreSQL, MongoDB, SQLite and Firebase
 - 🐳 **DevOps** - containerized deployments and CI/CD pipelines with Docker and GitHub Actions
 - 🤖 **AI** - integrating the Anthropic Claude API into production workflows
 
@@ -64,7 +64,7 @@ Full-Stack Developer with 1–2 years of commercial experience, building web pro
 | Language | Level |
 | :-- | :-- |
 | 🇺🇦 Ukrainian | Native |
-| 🇬🇧 English | Intermediate (B1–B2) |
+| En English | Intermediate (B1–B2) |
 
 ---
 
